@@ -9,7 +9,7 @@
 - [5-Vector Starter Fixtures](sample_5_vectors/): Free MIT sample lots, sales, and expected outcomes
 
 ## Commercial 40-Vector Compliance Pack ($59.00 One-Time)
-- POLAR_1099DA_CHECKOUT_URL: https://polar.sh/godparticle
+- POLAR_1099DA_CHECKOUT_URL: https://buy.polar.sh/polar_cl_n4bVIJnOf8g3nLCsKUeEy60m3lHwzQAmL2IRG1QN5ur
 - Includes full 40-vector adversarial regression suite (`commercial_only/adversarial_40_vectors.json`), SARIF CI validation, and offline bundle
 
 ## Ecosystem Cross-Links

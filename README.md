@@ -58,7 +58,7 @@ Exit codes:
 
 ## Commercial 40-Vector Pack & Related 2026 Tax Compliance Tools
 
-- **Full 40-Vector Adversarial Regression Pack (`$59.00` one-time):** Complete `commercial_only/adversarial_40_vectors.json` covering 3-lot splits, FIFO/HIFO/SpecID divergence, 1-satoshi & 18-decimal wei precision, leap-year IRC 1222 anniversaries, fee-adjusted cliffs, multi-stablecoin splits, PDAP ordering, Box 11c splits, invalid TIN/DTIF traps, and lot exhaustion -> **[Get the Full 40-Vector Pack on Polar.sh ($59)](https://polar.sh/godparticle)** (`POLAR_1099DA_CHECKOUT_URL`)
+- **Full 40-Vector Adversarial Regression Pack (`$59.00` one-time):** Complete `commercial_only/adversarial_40_vectors.json` covering 3-lot splits, FIFO/HIFO/SpecID divergence, 1-satoshi & 18-decimal wei precision, leap-year IRC 1222 anniversaries, fee-adjusted cliffs, multi-stablecoin splits, PDAP ordering, Box 11c splits, invalid TIN/DTIF traps, and lot exhaustion -> **[Get the Full 40-Vector Pack on Polar.sh ($59)](https://buy.polar.sh/polar_cl_n4bVIJnOf8g3nLCsKUeEy60m3lHwzQAmL2IRG1QN5ur)** (`POLAR_1099DA_CHECKOUT_URL`)
 - **Wedge #1: 2026 US 51-State 1099-NEC / 1099-K Validator (Sub-$2,000 CF/SF Dead-Zone):**
   - Open-Source MIT 5-State Repo: https://github.com/GodParticle72774/irs-1099-2026-state-thresholds
   - Full 51-State Polar Pack (`$49.00` one-time): https://buy.polar.sh/polar_cl_gsz9TMlxqXOV3wIUFpUNJKu8BcwPqm9dpYkft0GjCxO
