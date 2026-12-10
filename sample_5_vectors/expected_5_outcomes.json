@@ -1,0 +1,54 @@
+{
+  "options": {
+    "method": "fifo",
+    "optional_stablecoin": true,
+    "optional_nft": true
+  },
+  "expected_summary": {
+    "total_sales_evaluated": 6,
+    "forms_1099da_emitted": 7,
+    "exempt_sales_count": 1,
+    "split_sales_count": 1,
+    "cliffs_triggered_count": 2,
+    "validation_errors_count": 0
+  },
+  "vector_assertions": [
+    {
+      "vector_id": "VEC-01",
+      "customer_id": "CUST-01",
+      "description": "Single BTC disposition splits across noncovered pre-2026, covered long-term, and covered short-term buckets",
+      "expected_buckets": ["covered_short_term", "covered_long_term", "noncovered_pre_2026"],
+      "expected_forms_count": 3
+    },
+    {
+      "vector_id": "VEC-02",
+      "customer_id": "CUST-02",
+      "description": "PDAP $600.01 aggregate triggers 100% all-or-nothing reporting across both sales",
+      "expected_forms_count": 2,
+      "expected_de_minimis_status": "cliff_exceeded_pdap_all_or_nothing"
+    },
+    {
+      "vector_id": "VEC-03",
+      "customer_id": "CUST-03",
+      "description": "Designated stablecoin $10,050 gross minus $50 tx cost equals $10,000.00 net and stays exempt",
+      "expected_forms_count": 0,
+      "expected_exempt_reason": "exempt_stablecoin_under_10000"
+    },
+    {
+      "vector_id": "VEC-04",
+      "customer_id": "CUST-04",
+      "description": "Specified NFT $610.00 net exceeds $600 cliff and reports DTI 999999999 plus Box 11c primary sale",
+      "expected_forms_count": 1,
+      "expected_box_1a_dti": "999999999",
+      "expected_box_11c_primary_sale_proceeds_usd": "610.00"
+    },
+    {
+      "vector_id": "VEC-05",
+      "customer_id": "CUST-05",
+      "description": "Unregistered DTIF 999999999 fallback with Reg. 301.6109-4 masked TIN ***-**-6789",
+      "expected_forms_count": 1,
+      "expected_masked_tin": "***-**-6789",
+      "expected_box_1a_dti": "999999999"
+    }
+  ]
+}

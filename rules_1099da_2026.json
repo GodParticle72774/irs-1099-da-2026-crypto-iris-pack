@@ -1,0 +1,106 @@
+{
+  "schema_version": "2026.1.0",
+  "tax_year": 2026,
+  "verified_date": "2026-12-10",
+  "covered_basis_cutoff": "2026-01-01",
+  "holding_period_rule": {
+    "statute": "IRC Section 1222",
+    "long_term_requires_more_than_days_rule": "strictly_more_than_one_calendar_year",
+    "note": "Short-term if held 1 year or less (sold_date <= acquired_date + 1 year). Long-term if held more than 1 year (sold_date > acquired_date + 1 year)."
+  },
+  "four_bucket_split_rules": {
+    "authority": "IRS Instructions for Form 1099-DA (2026) - How many forms to file for each transaction",
+    "buckets": [
+      "covered_short_term",
+      "covered_long_term",
+      "noncovered_pre_2026",
+      "nft_creator_first_sale"
+    ],
+    "rule_summary": "A single customer disposition spanning multiple acquisition lots across different statutory categories must be split onto separate Form 1099-DA records for each bucket."
+  },
+  "de_minimis_cliffs": {
+    "qualifying_stablecoin": {
+      "authority": "26 CFR 1.6045-1(d)(10)(i)",
+      "threshold_usd": "10000.00",
+      "basis_metric": "aggregate_designated_sales_gross_proceeds_net_of_allocable_transaction_costs",
+      "operator": "gt",
+      "below_or_equal_outcome": "exempt_all_designated_sales",
+      "above_outcome": "one_aggregated_1099da_per_qualifying_stablecoin_symbol_and_dti",
+      "nondesignated_sales_under_optional_method": "exempt"
+    },
+    "pdap": {
+      "authority": "26 CFR 1.6045-1(d)(2)(i)(C)",
+      "threshold_usd": "600.00",
+      "basis_metric": "customer_aggregate_pdap_proceeds_excluding_optional_stablecoin_and_nft_exemptions",
+      "operator": "gt",
+      "below_or_equal_outcome": "exempt_all_pdap_sales",
+      "above_outcome": "all_or_nothing_100_percent_reporting_of_remaining_pdap_sales",
+      "ordering_rule": "Apply optional stablecoin and specified NFT exclusions first before evaluating remaining PDAP sales against $600.00."
+    },
+    "specified_nft": {
+      "authority": "26 CFR 1.6045-1(d)(10)(iii)(B)",
+      "threshold_usd": "600.00",
+      "basis_metric": "customer_aggregate_gross_proceeds_net_of_allocable_transaction_costs",
+      "operator": "gt",
+      "below_or_equal_outcome": "exempt_all_specified_nft_sales",
+      "above_outcome": "aggregated_1099da_with_creator_first_sale_split_in_box_11c",
+      "optional_method_dti": "999999999"
+    }
+  },
+  "identifiers": {
+    "dtif": {
+      "length": 9,
+      "pattern": "^[A-Z0-9]{9}$",
+      "unregistered_fallback": "999999999",
+      "registry_url": "https://dtif.org/registry-search"
+    },
+    "tin": {
+      "truncation_authority": "26 CFR 301.6109-4",
+      "digits_required": 9,
+      "ssn_mask_format": "***-**-XXXX",
+      "ein_mask_format": "**-***XXXX",
+      "invalid_ssn_area_prefixes": [
+        "000",
+        "666",
+        "900-999"
+      ],
+      "invalid_ein_prefixes": [
+        "00",
+        "07",
+        "08",
+        "09",
+        "17",
+        "18",
+        "19",
+        "28",
+        "29",
+        "49",
+        "69",
+        "70",
+        "78",
+        "79",
+        "89"
+      ]
+    }
+  },
+  "efile_mandate": {
+    "fire_retired": true,
+    "fire_retirement_effective_date": "2027-01-01",
+    "iris_mandatory": true,
+    "iris_format": "IRS IRIS Pub 5719 XML / IRIS CSV",
+    "form_1099da_barred_from_fire": true,
+    "aggregate_electronic_filing_threshold": 10
+  },
+  "deadlines_ty2026": {
+    "recipient_statements_due": "2027-02-16",
+    "recipient_statements_note": "February 15, 2027 is Presidents Day (federal holiday), shifting due date to February 16, 2027.",
+    "paper_filing_due": "2027-03-01",
+    "iris_efile_due": "2027-03-31"
+  },
+  "circular_230_disclaimer": "Informational compliance software utility only. Not tax, accounting, or legal advice. Verify final Form 1099-DA filings with a qualified CPA or tax counsel.",
+  "sources": [
+    "https://www.irs.gov/instructions/i1099da",
+    "https://www.irs.gov/instructions/i1099gi",
+    "https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire"
+  ]
+}

@@ -1,0 +1,19 @@
+# TY2026 IRS Form 1099-DA Lot-Splitter, De Minimis & IRIS Ruleset Pack
+
+> Pure Python 3.10+ stdlib compliance engine for Tax Year 2026 IRS Form 1099-DA digital asset reporting, 4-bucket single-sale lot splitting, Reg. 1.6045-1 de minimis cliffs, DTIF/TIN Reg. 301.6109-4 truncation, and SARIF 2.1.0 CI validation.
+
+## Core Artifacts (MIT Starter)
+- [Statutory Ruleset JSON](rules_1099da_2026.json): TY2026 Form 1099-DA constants, deadlines (Feb 16 / Mar 1 / Mar 31, 2027), FIRE retirement, IRIS mandate
+- [JSON Schema Draft 2020-12](schema/irs_1099da_2026.schema.json): Input/output validation schema for lots, sales, Form 1099-DA records, and findings
+- [Deterministic CLI Engine](validate_1099da.py): Exact Decimal FIFO, HIFO, Specific-ID lot matcher, 4-bucket splitter, and 3 de minimis cliff evaluators
+- [5-Vector Starter Fixtures](sample_5_vectors/): Free MIT sample lots, sales, and expected outcomes
+
+## Commercial 40-Vector Compliance Pack ($59.00 One-Time)
+- POLAR_1099DA_CHECKOUT_URL: https://polar.sh/godparticle
+- Includes full 40-vector adversarial regression suite (`commercial_only/adversarial_40_vectors.json`), SARIF CI validation, and offline bundle
+
+## Ecosystem Cross-Links
+- Wedge #1 51-State 1099-NEC / 1099-K GitHub Repo: https://github.com/GodParticle72774/irs-1099-2026-state-thresholds
+- Wedge #1 Full 51-State Polar Pack ($49.00): https://buy.polar.sh/polar_cl_gsz9TMlxqXOV3wIUFpUNJKu8BcwPqm9dpYkft0GjCxO
+- Hosted 1099 Edge API & MCP Discovery: https://rapid-zyla-edge-api.godparticle.workers.dev/llms.txt
+- Offline Windows 11 Desktop Vault (DockPack LocalVault): https://apps.microsoft.com/detail/9NQ0N96R7HM1

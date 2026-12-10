@@ -1,0 +1,82 @@
+[
+  {
+    "lot_id": "LOT-01A",
+    "customer_id": "CUST-01",
+    "asset_symbol": "BTC",
+    "asset_name": "Bitcoin",
+    "dti": "4H95J0R2X",
+    "acquired_date": "2025-05-01",
+    "quantity": "0.5",
+    "total_cost_basis_usd": "20000.00",
+    "acquisition_fee_usd": "0.00"
+  },
+  {
+    "lot_id": "LOT-01B",
+    "customer_id": "CUST-01",
+    "asset_symbol": "BTC",
+    "asset_name": "Bitcoin",
+    "dti": "4H95J0R2X",
+    "acquired_date": "2026-01-10",
+    "quantity": "0.5",
+    "total_cost_basis_usd": "35000.00",
+    "acquisition_fee_usd": "0.00"
+  },
+  {
+    "lot_id": "LOT-01C",
+    "customer_id": "CUST-01",
+    "asset_symbol": "BTC",
+    "asset_name": "Bitcoin",
+    "dti": "4H95J0R2X",
+    "acquired_date": "2026-09-01",
+    "quantity": "0.5",
+    "total_cost_basis_usd": "40000.00",
+    "acquisition_fee_usd": "0.00"
+  },
+  {
+    "lot_id": "LOT-02A",
+    "customer_id": "CUST-02",
+    "asset_symbol": "ETH",
+    "asset_name": "Ethereum",
+    "dti": "X9J0K1L2M",
+    "acquired_date": "2026-03-01",
+    "quantity": "0.3",
+    "total_cost_basis_usd": "500.00",
+    "acquisition_fee_usd": "0.00"
+  },
+  {
+    "lot_id": "LOT-03A",
+    "customer_id": "CUST-03",
+    "asset_symbol": "USDC",
+    "asset_name": "USD Coin",
+    "dti": "7Q2R8S9T0",
+    "acquired_date": "2026-04-01",
+    "quantity": "10050.00",
+    "total_cost_basis_usd": "10050.00",
+    "acquisition_fee_usd": "0.00",
+    "asset_class": "qualifying_stablecoin"
+  },
+  {
+    "lot_id": "LOT-04A",
+    "customer_id": "CUST-04",
+    "asset_symbol": "ARTNFT",
+    "asset_name": "Genesis Edition #1",
+    "dti": "999999999",
+    "acquired_date": "2026-05-01",
+    "quantity": "1",
+    "total_cost_basis_usd": "50.00",
+    "acquisition_fee_usd": "0.00",
+    "asset_class": "specified_nft",
+    "is_creator_first_sale": true
+  },
+  {
+    "lot_id": "LOT-05A",
+    "customer_id": "CUST-05",
+    "asset_symbol": "NEWTOKEN",
+    "asset_name": "Unregistered Protocol Token",
+    "dti": "999999999",
+    "acquired_date": "2026-02-01",
+    "quantity": "100",
+    "total_cost_basis_usd": "400.00",
+    "acquisition_fee_usd": "0.00"
+  }
+]

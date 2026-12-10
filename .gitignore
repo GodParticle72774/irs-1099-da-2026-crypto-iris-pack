@@ -1,0 +1,7 @@
+commercial_only/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sarif
+.DS_Store
